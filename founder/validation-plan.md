@@ -88,3 +88,10 @@ Assumptions harvested from `founder/discovery-pack.md` (Problem Statement, ICP, 
 
 * **Prediction (dated 2026-12-07):** Out of 5 Mom Test interviews, **4 of 5** will recount a specific recent opener/small-talk frustration with a clear workaround, and **3 of 5** will accept the immediate concierge pilot or warm-intro commitment ask (**Confidence:** Medium — 65%).
 * **Post-Decide-By Calibration Note (complete after 2026-12-14):** *[Write two sentences comparing the predicted 3/5 commitment rate against actual results and what any gap reveals about optimism bias or ICP targeting.]*
+
+---
+
+## $0 Pre-Build Validation & Trust-Safety Check
+
+* **Zero-engineering-dollar test sequence:** (1) Mom Test past-behavior interviews with explicit commitment ask -> (2) manual Concierge banter pairings with tracked reply/chemistry outcomes -> (3) single-ask landing page if testing message resonance.
+* **Trust & safety assumption to verify:** Verify in interviews and concierge tests whether liveness/verification cues and clear in-app boundaries increase users' comfort engaging in banter without moving off-platform prematurely.

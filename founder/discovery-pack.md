@@ -85,3 +85,13 @@ For single adults who feel drained by photo-first swiping and repetitive small t
 ## 6. Positioning Statement
 
 **JBF Dating** is the banter-first dating app for single adults who want fun, low-pressure chemistry before small talk. Unlike photo-first dating apps that trap conversations in generic openers and swipe fatigue, we lead with humor and conversational spark from message one.
+
+---
+
+## Banter-First Hypothesis, Trust & Safety, and Real-World Inspiration
+
+* **Why banter-first dating works (hypothesis):** Single adults (ages 23–35) hit opener and small-talk fatigue on photo-first apps because static photos do not prove conversational chemistry. Starting with low-pressure, playful banter surfaces humor, tone, and mutual spark early while screening out low-effort interactions.
+* **Testing with $0 engineering spend:** Run Mom Test interviews focused on recent stalled chats and workarounds, followed by a manual **Concierge** banter pairing test and a single-ask landing page before writing product code.
+* **Competitor security shortcomings & our response:** Other apps struggle with fake/AI profiles, early off-platform scam pivots, overexposed personal/location details, and slow moderation. We address this with progressive liveness/verification gates, keeping early banter in-app with clear anti-scam/solicitation guardrails, minimizing early PII exposure, and offering fast block/report exits.
+* **Confidence & meaningful outcomes:** Trust is earned through genuine two-way banter, clear boundaries against solicitation or financial/off-platform pressure, and frictionless exit controls—optimizing for real chemistry and safe next steps rather than endless swipes.
+* **Real-world inspiration:** Pull prompt-driven conversation starters from **Hinge** and playful/low-pressure interaction mechanics from prompt/chemistry-first dating formats to make starting banter natural rather than awkward.

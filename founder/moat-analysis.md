@@ -82,3 +82,9 @@ If Mom Test interviews and the Experiment 1/2 tests show that users either prefe
 ### 3. The Compounding Test
 - **After 100 customers and six months of ordinary usage:** A structured dataset of banter prompt performance and pairing/conversation outcomes—plus active user familiarity in our target cohort—exists that did not exist at customer one (whereas if we only store raw chat text without measuring prompt/pairing outcomes, the compounding asset is **none**).
 - **Design change if compounding is absent:** Add lightweight, explicit post-banter feedback/outcome tags and cohort activity tracking to the core flow at modest engineering cost (a small schema and UI/event addition during MVP build).
+
+---
+
+## Trust, Safety & Banter Differentiation Notes
+
+* **Defensibility angle:** Surface banter prompts alone are easy to copy, so long-term strength comes from pairing genuine conversational chemistry with strong trust/safety norms (anti-scam, anti-solicitation, privacy-first defaults) and compounding banter/pairing signals rather than generic swipe mechanics.
